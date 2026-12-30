@@ -7,7 +7,7 @@ name = "quantrisk-core"
 version = "0.1.0"
 description = "Technical indicators, strategy backtesting, factor research and valuation tools extracted from QuantRiskPro"
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "LicenseRef-MITNC-1.0" }
 authors = [{ name = "Mengdan Xue" }]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26", "pandas>=2.1", "scipy>=1.11"]

@@ -5,7 +5,7 @@ This module provides 25 advanced custom composite indicators for technical analy
 including trend quality, multi-timeframe, market state, trading signals, and risk-adjusted metrics.
 
 Copyright (c) 2025 TraderX. All rights reserved.
-Licensed under the MIT License.
+Licensed under the MIT + NO CLAUDE License (MITNC-1.0).
 """
 
 from .custom_indicators import (

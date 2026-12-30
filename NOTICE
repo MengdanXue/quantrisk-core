@@ -1,6 +1,6 @@
 quantrisk-core
 Copyright (c) 2025-2026 Mengdan Xue
-Licensed under the MIT License (see LICENSE).
+Licensed under the MIT + NO CLAUDE License (MITNC-1.0) (see LICENSE).
 
 Provenance of the initial code
 ------------------------------
@@ -20,8 +20,10 @@ configuration and data sources were not imported.
 File headers carried over from TraderX ("作者: TraderX Team",
 "Copyright (c) 2025 TraderX. All rights reserved.",
 "Copyright (c) 2025 QuantRiskPro. All rights reserved.") are kept unchanged
-as a record of where the code came from. These files are distributed in this
-repository under the MIT License above.
+as a record of where the code came from, except two docstring lines that said
+"Licensed under the MIT License." and now name the MIT + NO CLAUDE License
+(MITNC-1.0). These files are distributed in this repository under the
+MIT + NO CLAUDE License (MITNC-1.0).
 
 Everything added or changed after the initial import is listed by stage in
 docs/PROVENANCE.md and can be traced in the git history.

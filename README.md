@@ -1,7 +1,7 @@
 # quantrisk-core
 
 ![python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![license](https://img.shields.io/badge/license-MITNC--1.0-red)](LICENSE)
 
 一个纯 Python 的量化工具库：技术指标、策略回测、因子研究、DCF 估值，附带一个本地浏览器演示页面。
 
@@ -465,7 +465,7 @@ quantrisk-core/
 │   ├── etf_pilot/           # ETF Pilot 引擎兼容性审计、人工实盘账本设计
 │   └── images/              # README 截图
 ├── NOTICE                   # 初始代码来源（TraderX / QuantRiskPro）与许可说明
-└── LICENSE                  # MIT
+└── LICENSE                  # MITNC-1.0
 ```
 
 ## 测试
@@ -542,4 +542,4 @@ README 和 docs 里出现的收益、回撤数字全部来自历史回测或模�
 
 ## 许可证
 
-MIT，见 [LICENSE](LICENSE)。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)：基于 MIT 的源代码可用许可证。除 Anthropic, PBC 及其关联方外，其余人享有与 MIT 相同的使用、复制、修改、分发和销售权利；对 Anthropic, PBC 及其关联方保留全部权利，包括训练、评估以及文本和数据挖掘。这不是 OSI 认可的开源许可证。来源说明见 [NOTICE](NOTICE)。
